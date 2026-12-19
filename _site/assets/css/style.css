@@ -710,62 +710,30 @@ table td {
   color: #099;
 }
 
-/* Custom styles for academic website */
-/* Author profile styling */
-.author__avatar {
-  display: table-cell;
-  vertical-align: top;
-  width: 180px;
-  height: auto;
-  margin-left: 2em;
-  margin-right: 1em;
-}
-
-.author__avatar img {
-  max-width: 100%;
-  width: 200px;
-  height: auto;
-}
-
-.author__content {
-  display: table-cell;
-  vertical-align: top;
-  padding-left: 90px;
-  font-size: 0.9em;
-}
-
-.author__name {
-  margin: 0;
-  font-size: 1.3em;
-  font-weight: 500;
-}
-
-.contact-list {
-  margin: 15px 0;
-  padding: 0;
-  list-style: none;
-  font-size: 1.1em;
-}
-
-.contact-list li {
-  margin: 2px 0;
-}
-
-.author__content p {
-  font-size: 1.1em;
-  line-height: 1.5;
-}
-
-/* Additional body styling */
+/* ==========================================================================
+   Refined Minimal Academic Homepage Styles
+   Inspired by chhzh123.github.io with compact section spacing
+   ========================================================================== */
 body {
   line-height: 1.5;
   color: #333;
+  background-color: #fdfdfd;
+}
+
+.site-header,
+.site-footer {
+  display: none;
+}
+
+.page-content {
+  padding: 0;
 }
 
 .wrapper {
-  max-width: 800px;
+  max-width: 840px;
   margin: 0 auto;
-  padding: 20px;
+  padding: 26px 24px 16px;
+  box-sizing: border-box;
 }
 
 .post {
@@ -776,129 +744,488 @@ body {
 .post-content {
   font-size: 1.05em;
   line-height: 1.5;
+  margin-bottom: 0;
 }
 
-.post-content p {
-  margin-bottom: 16px;
-  text-align: justify;
+/* Consistent, clean links (matching chhzh123.github.io prose links) */
+a {
+  color: #2a7ae2;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:visited {
+  color: #2a7ae2;
+}
+
+a:hover {
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ==========================================================================
+   Profile Header (Flexbox, chhzh123-inspired)
+   ========================================================================== */
+.profile-card {
+  display: flex;
+  align-items: center;
+  column-gap: 52px;
+  row-gap: 20px;
+  margin: 4px 0 20px;
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  flex: 0 0 auto;
+}
+
+.profile-photo img {
+  width: 172px;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.11);
+}
+
+.profile-info {
+  flex: 1 1 300px;
+  min-width: 240px;
+}
+
+.profile-name {
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #111;
+  margin: 0 0 10px;
+}
+
+.profile-affiliation {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #555;
+}
+
+.profile-affiliation li {
+  margin: 1px 0;
+}
+
+.profile-affiliation li:first-child {
+  font-weight: 500;
+  color: #333;
+}
+
+.profile-email {
+  margin: 0 0 14px;
+  font-size: 15px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-email i {
+  color: #0066cc;
+  margin-right: 0;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #333;
+  background-color: #f1f3f5;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.profile-links a:visited {
+  color: #333;
+}
+
+.profile-links a:hover {
+  background-color: #0066cc;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.profile-links i {
+  margin-right: 0;
+  font-size: 0.95em;
+}
+
+/* ==========================================================================
+   Bio & Section Headings (Compact Vertical Rhythm)
+   ========================================================================== */
+.post-content p.bio {
+  margin: 0 0 14px;
+  color: #333;
+  text-align: left;
+  font-size: 1em;
+  line-height: 1.5;
 }
 
 .post-content h3 {
-  margin-top: 40px;
-  margin-bottom: 20px;
+  font-size: 1.6em;
+  font-weight: 400;
   color: #2c3e50;
-  padding-bottom: 8px;
-  font-size: 1.8em;
-}
-
-/* Increase heading sizes */
-h1 {
-  font-size: 2.5em;
-}
-
-h2 {
-  font-size: 2em;
-}
-
-h3 {
-  font-size: 1.75em;
-}
-
-h4 {
-  font-size: 1.5em;
-}
-
-h5 {
-  font-size: 1.25em;
-}
-
-h6 {
-  font-size: 1.1em;
-}
-
-/* Ensure all text elements inherit larger font size */
-p, li, span, a, td, th {
-  font-size: inherit;
-}
-
-/* Make sure tables use larger font */
-table {
-  font-size: 1em;
-}
-
-/* List items */
-ul, ol {
-  font-size: 1em;
-}
-
-/* Links */
-a {
-  font-size: inherit;
-}
-
-/* Keep all links the same color, even when visited */
-.author__content a:visited {
-  color: #2a7ae2; /* Same as unvisited link color */
-}
-
-/* News section font size should match body text */
-#news + div {
-  font-size: 1em;
-}
-
-#news + div ul {
-  font-size: 1em;
-}
-
-#news + div li {
-  font-size: 1em;
-  line-height: 1.6;
-}
-
-/* Override minima styles */
-.site-header {
-  display: none;
-}
-
-.site-footer {
-  display: none;
-}
-
-.page-content {
+  margin: 22px 0 10px;
   padding: 0;
+  line-height: 1.4;
 }
 
-/* Responsive design */
-@media screen and (max-width: 768px) {
+/* ==========================================================================
+   News Section (Borderless, Compact, No Scroll Trap)
+   ========================================================================== */
+.news-list {
+  list-style: none;
+  margin: 0 0 6px;
+  padding: 0;
+  font-size: 1em;
+}
+
+.news-list li {
+  position: relative;
+  padding-left: 14px;
+  margin-bottom: 5px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.news-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #b0b0b5;
+}
+
+.news-list li:last-child {
+  margin-bottom: 0;
+}
+
+.news-date {
+  color: #555;
+  font-size: 1em;
+  margin-right: 4px;
+}
+
+.news-tag {
+  font-weight: 500;
+  font-size: 1em;
+  margin-right: 4px;
+}
+
+.news-tag--event,
+.news-tag--academic,
+.news-tag--graduation {
+  color: #0f8a5f;
+}
+
+.news-tag--internship {
+  color: #c2600a;
+}
+
+/* ==========================================================================
+   Publications (Original Body Font, Dark Gray Italic Venues)
+   ========================================================================== */
+.pub-list {
+  margin: 0 0 6px;
+  font-size: 1em;
+}
+
+.pub-item {
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.pub-item:last-child {
+  margin-bottom: 0;
+}
+
+.pub-title {
+  font-size: 1em;
+  font-weight: bold;
+  line-height: 1.5;
+  color: #111;
+}
+
+.pub-title a,
+.pub-title a:visited {
+  color: #111;
+}
+
+.pub-title a:hover {
+  color: #0066cc;
+  text-decoration: underline;
+}
+
+.pub-authors {
+  font-size: 1em;
+  color: #333;
+  line-height: 1.5;
+  margin-top: 1px;
+}
+
+.pub-authors strong {
+  color: #111;
+  font-weight: bold;
+}
+
+.pub-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 2px;
+  font-size: 1em;
+  line-height: 1.5;
+  color: #555;
+}
+
+.pub-venue,
+.pub-status {
+  color: #767676;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.pub-sep {
+  margin: 0 7px;
+  color: #b0b0b5;
+}
+
+.pub-meta a,
+.pub-meta a:visited {
+  color: #2a7ae2;
+  font-weight: 400;
+}
+
+.pub-meta a:hover {
+  color: #111;
+}
+
+.pub-meta i {
+  margin-right: 4px;
+  font-size: 0.92em;
+}
+
+.pub-box {
+  margin: 8px 0 4px;
+  padding: 10px 14px;
+  background-color: #f6f7f9;
+  border: 1px solid #eaecf0;
+  border-radius: 6px;
+  font-size: 0.9em;
+  line-height: 1.55;
+  color: #333;
+}
+
+.pub-bib {
+  font-family: monospace;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   Education & Internship Tables (Tight Spacing & Balanced Logos)
+   ========================================================================== */
+.edu-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 6px;
+  font-size: 1em;
+  color: #333;
+}
+
+.edu-table td {
+  padding: 6px 6px 6px 0;
+  border: none;
+  vertical-align: top;
+  line-height: 1.5;
+}
+
+.edu-table tr + tr td {
+  padding-top: 10px;
+}
+
+.edu-main {
+  width: 52%;
+}
+
+.edu-school {
+  font-weight: bold;
+  color: #111;
+}
+
+.edu-loc {
+  font-weight: 400;
+  color: #555;
+}
+
+.edu-detail {
+  font-size: 1em;
+  color: #333;
+}
+
+.edu-date {
+  width: 32%;
+  text-align: center;
+  vertical-align: top;
+  padding-right: 0;
+  color: #555;
+  font-size: 1em;
+  white-space: nowrap;
+}
+
+.edu-logo {
+  width: 16%;
+  text-align: center;
+  vertical-align: middle !important;
+  padding-right: 0;
+}
+
+.edu-logo img {
+  width: 78px;
+  max-height: 78px;
+  height: auto;
+  object-fit: contain;
+  display: inline-block;
+}
+
+/* ==========================================================================
+   Honors & Awards
+   ========================================================================== */
+.awards-list {
+  margin: 0 0 6px 18px;
+  padding: 0;
+  font-size: 1em;
+}
+
+.awards-list li {
+  margin-bottom: 4px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.awards-list li:last-child {
+  margin-bottom: 0;
+}
+
+.awards-list strong {
+  font-weight: bold;
+  color: #111;
+}
+
+.award-year {
+  color: #555;
+  font-size: 1em;
+  margin-left: 6px;
+}
+
+/* ==========================================================================
+   Footer & Visitor Widget
+   ========================================================================== */
+.site-divider {
+  margin: 22px 0 12px;
+  border: 0;
+  border-top: 1px solid #eaecef;
+}
+
+.custom-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 8px;
+}
+
+.footer-meta {
+  font-size: 0.86em;
+  color: #76767c;
+  line-height: 1.5;
+}
+
+.footer-meta p {
+  margin: 2px 0;
+}
+
+.visitor-map {
+  text-align: center;
+  margin-top: 4px;
+  transform: scale(0.6);
+  transform-origin: top center;
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+@media screen and (max-width: 640px) {
   .wrapper {
-    padding: 15px;
+    padding: 18px 16px 12px;
   }
-  .author__avatar img {
-    width: 120px;
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+    margin: 4px 0 18px;
   }
-  .author__content {
-    padding-left: 10px;
-    font-size: 1em;
+  .profile-name {
+    font-size: 30px;
   }
-  table {
-    font-size: 0.9em;
+  .profile-photo img {
+    width: 144px;
   }
-  .tooltip {
-    position: static;
-    display: inline;
+  .profile-info {
+    min-width: 0;
+    width: 100%;
   }
-  .tooltip .tooltiptext {
-    display: none;
+  .profile-email,
+  .profile-links {
+    justify-content: center;
+  }
+  .edu-table td {
+    display: block;
+    width: 100%;
+    padding: 2px 0;
+    text-align: left;
+  }
+  .edu-table tr + tr td:first-child {
+    padding-top: 12px;
+  }
+  .edu-date {
+    padding-right: 0;
+    margin-top: 2px;
+  }
+  .edu-logo {
+    display: none !important;
   }
 }
-/* Print styles */
+/* ==========================================================================
+   Print Styles
+   ========================================================================== */
 @media print {
-  .tooltip .tooltiptext {
+  .tooltip .tooltiptext,
+  .visitor-map {
     display: none;
-  }
-  #news + div {
-    height: auto !important;
-    overflow: visible !important;
   }
 }
 
